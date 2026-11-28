@@ -1,7 +1,7 @@
 class KotlinLsp < Formula
   desc "Official Language Server Protocol for the Kotlin language"
   homepage "https://github.com/Kotlin/kotlin-lsp"
-  version "271.2085.0"
+  version "271.3588.0"
   license "Apache-2.0"
 
   livecheck do
@@ -16,12 +16,12 @@ class KotlinLsp < Formula
     if Hardware::CPU.intel?
       url "https://download.jetbrains.com/language-server/kotlin-server/#{version}/kotlin-server-#{version}.sit",
           using: :nounzip
-      sha256 "68457ab1825331e3eac85191b7c32737cbd8993867f5a9c50dfe012c5509e8f7"
+      sha256 "75685e727b7bb0adcc9d17d9a955d108e4bf6e6c19a6ec838d97315da50cb85a"
     end
     if Hardware::CPU.arm?
       url "https://download.jetbrains.com/language-server/kotlin-server/#{version}/kotlin-server-#{version}-aarch64.sit",
           using: :nounzip
-      sha256 "2d22388f58be6f4dfa7a8f18c1e231871164dcacc16e407559029d7232816b4a"
+      sha256 "db72f02b4a70936133d66ffbe7540bbed1da3740ab4822dc6684edd04e51b296"
     end
   end
 
