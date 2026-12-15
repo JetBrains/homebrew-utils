@@ -5,21 +5,21 @@
 class Youtrack < Formula
   desc "A command-line interface for JetBrains YouTrack"
   homepage "https://github.com/JetBrains/youtrack-cli"
-  version "1.1.0"
+  version "1.2.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/JetBrains/youtrack-cli/releases/download/v1.1.0/youtrack_1.1.0_darwin_x86_64.tar.gz"
-      sha256 "7b86659c1c4ab7ca962a819f39285836e39c1848c7c469e47db19d40e86586f0"
+      url "https://github.com/JetBrains/youtrack-cli/releases/download/v1.2.0/youtrack_1.2.0_darwin_x86_64.tar.gz"
+      sha256 "7981aafdd9a5a57aacf7d57515d29d88bac98fda92daf03f6aa72a4a6496477b"
 
       define_method(:install) do
         bin.install "youtrack"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/JetBrains/youtrack-cli/releases/download/v1.1.0/youtrack_1.1.0_darwin_arm64.tar.gz"
-      sha256 "bd207dc47b3d3ca596e930cd5c8365dafd456bb175dd8c937154ab598537743d"
+      url "https://github.com/JetBrains/youtrack-cli/releases/download/v1.2.0/youtrack_1.2.0_darwin_arm64.tar.gz"
+      sha256 "121167da17758737052c7a7a8d6c610199c7138ea1324461da0f3a269f5faebd"
 
       define_method(:install) do
         bin.install "youtrack"
@@ -29,15 +29,15 @@ class Youtrack < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/JetBrains/youtrack-cli/releases/download/v1.1.0/youtrack_1.1.0_linux_x86_64.tar.gz"
-      sha256 "b9b71bf9e2e1814ca57a4869d041a18c4d12ad90326d83d4bab58ee509b7b1a3"
+      url "https://github.com/JetBrains/youtrack-cli/releases/download/v1.2.0/youtrack_1.2.0_linux_x86_64.tar.gz"
+      sha256 "c1ef5cf1aba2601dc00e16aa28351673f3ee2fe8533a3bd84873fec4cc6c2726"
       define_method(:install) do
         bin.install "youtrack"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/JetBrains/youtrack-cli/releases/download/v1.1.0/youtrack_1.1.0_linux_arm64.tar.gz"
-      sha256 "9f550f47cc32dc30450ca1d9a8b60daa305996409933ba4b70efef38bd9064e6"
+      url "https://github.com/JetBrains/youtrack-cli/releases/download/v1.2.0/youtrack_1.2.0_linux_arm64.tar.gz"
+      sha256 "24f792b434a8ed95890523008d350170fbca2226a6c42f91c754dbc01edab3ba"
       define_method(:install) do
         bin.install "youtrack"
       end
