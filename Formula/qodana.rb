@@ -5,21 +5,21 @@
 class Qodana < Formula
   desc "🔧 Run Qodana as fast as possible, with minimum effort required"
   homepage "https://github.com/JetBrains/qodana-cli"
-  version "2026.3.3"
+  version "2026.3.4"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/JetBrains/qodana-cli/releases/download/v2026.3.3/qodana_darwin_x86_64.tar.gz"
-      sha256 "4b2b95ae4ce6ec4c587f08b2028c169f606df833d59d02140a96a175aae49423"
+      url "https://github.com/JetBrains/qodana-cli/releases/download/v2026.3.4/qodana_darwin_x86_64.tar.gz"
+      sha256 "3e4377ef50c620e3c65e72ecfa2cc28c3b105abc413c82565d4690d18d8a1117"
 
       define_method(:install) do
         bin.install "qodana"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/JetBrains/qodana-cli/releases/download/v2026.3.3/qodana_darwin_arm64.tar.gz"
-      sha256 "746453a530962a9cd1b41357397c9a5eaa37afe4a48f2fa4359a60faf36c6efb"
+      url "https://github.com/JetBrains/qodana-cli/releases/download/v2026.3.4/qodana_darwin_arm64.tar.gz"
+      sha256 "8a17b6cdb9472ae03b811a647efea0c6f77242529ef2bb56b2129c7fb640fe4d"
 
       define_method(:install) do
         bin.install "qodana"
@@ -29,15 +29,15 @@ class Qodana < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/JetBrains/qodana-cli/releases/download/v2026.3.3/qodana_linux_x86_64.tar.gz"
-      sha256 "ff11e085677c62441c70f52d40537f2ec30f3c53786debc3ae71f8f1921bfbaf"
+      url "https://github.com/JetBrains/qodana-cli/releases/download/v2026.3.4/qodana_linux_x86_64.tar.gz"
+      sha256 "1e44b08a7dee25a0140bc334a12ca4456b29e01b903982befd88cea315aca5e5"
       define_method(:install) do
         bin.install "qodana"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/JetBrains/qodana-cli/releases/download/v2026.3.3/qodana_linux_arm64.tar.gz"
-      sha256 "e22d5331aa8f7f237ca36261fb39905862d727cd680711ad633f134aa70d4417"
+      url "https://github.com/JetBrains/qodana-cli/releases/download/v2026.3.4/qodana_linux_arm64.tar.gz"
+      sha256 "2b6ad51876d9cdd5b72f3312a990314c2ee020bac16c6de1c67c2f4afa2e55d4"
       define_method(:install) do
         bin.install "qodana"
       end
